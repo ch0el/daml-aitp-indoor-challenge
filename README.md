@@ -18,8 +18,8 @@ The notebook classifies indoor scene images into 67 classes. It fine-tunes Image
 
 | | |
 |---|---|
-| Submitted file | TODO: `recovery/submission.csv` or `submission.csv` |
-| Kaggle submission ID or timestamp | TODO |
+| Submitted file | `submission (2).csv` |
+| Kaggle submission ID or timestamp |  |
 | Public leaderboard score | TODO |
 
 The notebook writes three submission files. Only one of them was submitted:

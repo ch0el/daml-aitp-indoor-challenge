@@ -87,7 +87,7 @@ Validation accuracy: 83.77%
 
 Checkpoint: convnext384.pth
 
-Download link: [Insert Google Drive link]
+Download link: https://github.com/ch0el/daml-aitp-indoor-challenge/releases/download/v1.0/convnext384.pth
 
 SHA-256 checksum: 29bd4a91f9abe2d4e9f1d4fe77df0dcc1428447c5616b37018e1be61a3725edf  /kaggle/working/recovery/convnext384.pth
 

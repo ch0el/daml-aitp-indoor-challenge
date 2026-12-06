@@ -109,8 +109,7 @@ No external code beyond PyTorch, torchvision, scikit-learn, SciPy, NumPy, pandas
 
 ## Experiment summary
 
-TODO: a few sentences on what you tried and what you learned.
-
+Through this project, we learned how to systematically conduct ML experiments and evaluate the efficacies of our results. Through debugging and testing, we were introduced to new concepts such as fine-tuning, data augmentation, ensembling, and patience in early stopping, understanding how these factors affect overfitting and generalization. We also learned how to audit our experiments to idefntify signs of overfitting, patterns of misclassification, and complementary strengths across models.
 ### Validation results
 
 Accuracy on the 1,066-image validation split:
@@ -139,7 +138,7 @@ ChatGPT 6.2 Astra was used as assistance in the process of developing this noteb
 
 | Member | Contributions |
 |---|---|
-| TODO | TODO |
+| Both team members contributed equally to implementation, experimentation, debugging, and analysis for this project. | TODO |
 
 ## Filling in versions and checksums
 

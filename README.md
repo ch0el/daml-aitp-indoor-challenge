@@ -136,9 +136,7 @@ ChatGPT 6.2 Astra was used as assistance in the process of developing this noteb
 
 ## Member contributions
 
-| Member | Contributions |
-|---|---|
-| Both team members contributed equally to implementation, experimentation, debugging, and analysis for this project. | TODO |
+| Both team members contributed equally to implementation, experimentation, debugging, and analysis for this project. |
 
 ## Filling in versions and checksums
 

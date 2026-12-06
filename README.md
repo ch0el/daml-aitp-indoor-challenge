@@ -1,7 +1,7 @@
 # daml-aitp-indoor-challenge
 # DAML AITP Fall 26 Challenge: indoor scene classification
 
-Notebook: `notebook1529603a0d.ipynb`
+Notebook: `Indoor67_Scene_Classification_Experiments.ipynb`
 
 The notebook classifies indoor scene images into 67 classes. It fine-tunes ImageNet-pretrained ResNet50, ConvNeXt-Tiny and EfficientNetV2-S models, then compares single models and weighted ensembles on a stratified 20% validation split.
 

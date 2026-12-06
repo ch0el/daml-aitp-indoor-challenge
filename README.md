@@ -81,16 +81,18 @@ The Python version comes from the notebook metadata and the package versions fro
 
 ## Trained weights
 
-| Checkpoint | Architecture | Best validation accuracy | SHA-256 | Download link |
-|---|---|---|---|---|
-| `baseline.pth` | ResNet50, frozen backbone | 77.20% | TODO | TODO |
-| `finetune.pth` | ResNet50, `layer4` fine-tuned | 76.27% | TODO | TODO |
-| `augmentation.pth` | ResNet50, fine-tuned and augmented | 76.27% | TODO | TODO |
-| `regularized.pth` | ResNet50, label smoothing, cosine LR | 76.45% | TODO | TODO |
-| `convnext.pth` | ConvNeXt-Tiny, 224×224 | 81.05% | TODO | TODO |
-| `efficientnet.pth` | EfficientNetV2-S, 224×224 | 77.11% | TODO | TODO |
-| `recovery/convnext384.pth` | ConvNeXt-Tiny, 384×384 | 83.77% | TODO | TODO |
+Model: ConvNeXt Tiny (384 × 384)
 
+Validation accuracy: 83.77%
+
+Checkpoint: convnext384.pth
+
+Download link: [Insert Google Drive link]
+
+SHA-256 checksum: 29bd4a91f9abe2d4e9f1d4fe77df0dcc1428447c5616b37018e1be61a3725edf  /kaggle/working/recovery/convnext384.pth
+
+
+The checkpoint contains the trained model weights used to generate our final Kaggle submission. The weights can be reproduced by executing Part 13.4 of the notebook.
 The links must be accessible to the instructor, for example a private Kaggle dataset shared with them or a shared Google Drive folder.
 
 ## Pretrained weights
